@@ -1,0 +1,29 @@
+@import 'tailwindcss';
+
+@plugin 'tailwindcss-animate';
+
+/* Nama class bisa berbeda; pakai devtools untuk lihat class root Yoopta */
+.yoopta-editor-root,
+.yoopta-editor,
+.yoopta-container,
+.yoopta-content {
+    max-width: none !important;
+    width: 100% !important;
+}
+
+/* Kalau masih sempit karena parent “container” Tailwind: */
+.container,
+.prose {
+    max-width: 100% !important;
+    /* atau max-width: 100vw; sesuai layout */
+}
+
+.yoopta-editor p {
+    text-align: justify;
+    white-space: normal;
+    /* hapus whitespace berlebih, biar wrap normal */
+    word-break: break-word;
+    /* pastikan kata panjang nggak keluar area */
+    margin: 0 0 1em 0;
+    /* biar jarak antar paragraf rapi */
+}
