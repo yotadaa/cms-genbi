@@ -10,6 +10,7 @@
 /storage/*.key
 /storage/pail
 /vendor
+*.zip
 .DS_Store
 .env
 .env.backup
